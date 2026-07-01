@@ -1,6 +1,6 @@
 public class Hello {
     public static void main(String[] args) {
         System.out.println("My First Java Programming.");
-        System.out.println("CS 3354 Object-Oriented Design and Programming");
+        System.out.println("CS 3354 Object-Oriented Design & Programming");
     }
 }
